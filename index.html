@@ -405,6 +405,24 @@
   font-size: 0.9rem;
   font-weight: 600;
 }
+    .service-card {
+  overflow: hidden;
+  padding: 0 0 24px;
+  border-radius: 16px;
+}
+
+.service-img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.service-card h3,
+.service-card p {
+  padding: 0 20px;
+}
   </style>
 </head>
 <body>
@@ -474,20 +492,25 @@
         <h2>Our Specialized Services</h2>
         <p>We take care of every detail so you can relax in your home or office</p>
       </div>
-      <div class="grid-3">
-        <div class="card">
-          <h3>Home Cleaning</h3>
-          <p>Thorough cleaning for bedrooms, kitchens, and bathrooms using eco-friendly products safe for your furniture.</p>
-        </div>
-        <div class="card">
-          <h3>Office Cleaning</h3>
-          <p>A spotless, organized workspace that boosts productivity, with flexible scheduling outside peak hours.</p>
-        </div>
-        <div class="card">
-          <h3>Deep Sanitization</h3>
-          <p>Removing dust and germs from surfaces and upholstery to ensure healthier air and a safer environment.</p>
-        </div>
-      </div>
+    <div class="grid-3">
+  <div class="card service-card">
+    <img src="service-home.jpg" alt="Home Cleaning" class="service-img" />
+    <h3>Home Cleaning</h3>
+    <p>Thorough cleaning for bedrooms, kitchens, and bathrooms using eco-friendly products safe for your furniture.</p>
+  </div>
+
+  <div class="card service-card">
+    <img src="service-office.jpg" alt="Office Cleaning" class="service-img" />
+    <h3>Office Cleaning</h3>
+    <p>A spotless, organized workspace that boosts productivity, with flexible scheduling outside peak hours.</p>
+  </div>
+
+  <div class="card service-card">
+    <img src="service-sanitization.jpg" alt="Deep Sanitization" class="service-img" />
+    <h3>Deep Sanitization</h3>
+    <p>Removing dust and germs from surfaces and upholstery to ensure healthier air and a safer environment.</p>
+  </div>
+</div>
     </section>
 
     <!-- Pricing -->
