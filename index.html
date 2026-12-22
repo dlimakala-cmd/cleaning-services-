@@ -390,6 +390,21 @@
 .hero-content p {
   color: #e2e8f0;
 }
+    .hero-wide .showcase-badge {
+  position: absolute;
+  left: 24px;
+  bottom: 24px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #0f172a;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
   </style>
 </head>
 <body>
@@ -411,7 +426,7 @@
 
   <main class="container">
     <!-- Hero -->
-   <section class="hero-wide">
+ <section class="hero-wide">
   <video
     class="hero-video-bg"
     autoplay
@@ -424,19 +439,9 @@
     Your browser does not support the video tag.
   </video>
 
-  <div class="hero-overlay"></div>
-
-  <div class="hero-content">
-    <h1>Spotless spaces and peace of mind from the very first visit</h1>
-    <p>Professional cleaning services for homes and offices with eco-safe products and punctual schedules. Real quality you can see right away.</p>
-    <div class="hero-actions">
-      <a href="#book" class="btn">Request a Cleaning</a>
-      <a href="#results" class="btn btn-light">See Before / After</a>
-    </div>
-    <div class="showcase-badge">
-      <span class="badge-dot"></span>
-      <span>Guaranteed Professional Results</span>
-    </div>
+  <div class="showcase-badge">
+    <span class="badge-dot"></span>
+    <span>Guaranteed Professional Results</span>
   </div>
 </section>
 
